@@ -61,11 +61,6 @@
             <processing-class>org.dspace.app.rest.submit.step.DescribeStep</processing-class>
             <type>submission-form</type>
         </step-definition>
-        <step-definition id="publicationStep" mandatory="true">
-            <heading>submit.progressbar.describe.stepone</heading>
-            <processing-class>org.dspace.app.rest.submit.step.DescribeStep</processing-class>
-            <type>submission-form</type>
-        </step-definition>
         <step-definition id="personStep" mandatory="true">
             <heading>submit.progressbar.describe.stepone</heading>
             <processing-class>org.dspace.app.rest.submit.step.DescribeStep</processing-class>
@@ -172,8 +167,18 @@
             <processing-class>org.dspace.app.rest.submit.step.DuplicateDetectionStep</processing-class>
             <type>duplicates</type>
         </step-definition>
+		<step-definition id="publicationStep" mandatory="true">
+            <heading>submit.progressbar.describe.basic</heading>
+            <processing-class>org.dspace.app.rest.submit.step.DescribeStep</processing-class>
+            <type>submission-form</type>
+        </step-definition>
         <step-definition id="publicationJournalStep" mandatory="true">
-            <heading>submit.progressbar.describe.stepone</heading>
+            <heading>submit.progressbar.describe.journal</heading>
+            <processing-class>org.dspace.app.rest.submit.step.DescribeStep</processing-class>
+            <type>submission-form</type>
+        </step-definition>
+		<step-definition id="publicationCMMetadataStep" mandatory="true">
+            <heading>submit.progressbar.describe.cm.academic</heading>
             <processing-class>org.dspace.app.rest.submit.step.DescribeStep</processing-class>
             <type>submission-form</type>
         </step-definition>
@@ -182,13 +187,8 @@
             <processing-class>org.dspace.app.rest.submit.step.DescribeStep</processing-class>
             <type>submission-form</type>
         </step-definition>
-		<step-definition id="publicationCMMetadataStep" mandatory="true">
-            <heading>submit.progressbar.describe.stepone</heading>
-            <processing-class>org.dspace.app.rest.submit.step.DescribeStep</processing-class>
-            <type>submission-form</type>
-        </step-definition>
 		<step-definition id="publicationTesisStep" mandatory="true">
-            <heading>submit.progressbar.describe.stepone</heading>
+            <heading>submit.progressbar.describe.thesis</heading>
             <processing-class>org.dspace.app.rest.submit.step.DescribeStep</processing-class>
             <type>submission-form</type>
         </step-definition>
@@ -205,7 +205,6 @@
         <submission-process name="Publication">
             <step id="collection"/>
             <step id="publicationStep"/>
-            <step id="publicationJournalStep"/>
 			<step id="CustomCCLicenseStep"/>
             <step id="upload"/>
         </submission-process>
